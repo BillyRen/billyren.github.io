@@ -1,0 +1,17 @@
+{
+  "client_id": "https://billyren.github.io/oauth/mcp-remote-client.json",
+  "client_name": "Billy Local MCP Remote",
+  "client_uri": "https://billyren.github.io",
+  "redirect_uris": [
+    "http://localhost:19877/oauth/callback",
+    "http://127.0.0.1:19877/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
